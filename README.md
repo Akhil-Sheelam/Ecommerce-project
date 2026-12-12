@@ -135,7 +135,7 @@ VITE_API_URL=http://localhost:3000
 For production, configure the following environment variable in Render:
 
 ```env
-VITE_API_URL=https://ecommerce-backend-rh36.onrender.com
+VITE_API_URL=(https://ecommerce-frontend-gkaa.onrender.com/checkout)
 ```
 
 ### 5. Start the development server
@@ -210,7 +210,7 @@ Main API operations include:
 | `/api/orders`           | GET    | Retrieve customer orders  |
 
 **Backend API:**
-[https://ecommerce-backend-rh36.onrender.com](https://ecommerce-backend-rh36.onrender.com)
+[https://ecommerce-frontend-gkaa.onrender.com/checkout](https://ecommerce-frontend-gkaa.onrender.com/checkout)
 
 ---
 
