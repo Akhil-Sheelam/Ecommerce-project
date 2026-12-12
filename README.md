@@ -1,24 +1,20 @@
 # 🛍️ ShopEasy – E-commerce Frontend
 
-```html
-<p align="center">
-  <img src="./public/images/logo.png" alt="ShopEasy Logo" width="180">
-</p>
+\<p align="center">   \<img src="./public/images/logo.png" alt="ShopEasy Logo" width="180"> \</p>
 
-<h3 align="center">A Modern Online Shopping Experience</h3>
+\<h3 align="center">A Modern Online Shopping Experience\</h3>
 
-<p align="center">
-  A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS.
-</p>
+\<p align="center">
+&#x20; A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS.
+\</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-19-blue?logo=react" alt="React">
-  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Vite-6-purple?logo=vite" alt="Vite">
-  <img src="https://img.shields.io/badge/Status-Deployed-success" alt="Status">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/React-19-blue?logo=react](https://img.shields.io/badge/React-19-blue?logo=react)" alt="React">
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)" alt="JavaScript">
+&#x20; \<img src="[https://img.shields.io/badge/Vite-6-purple?logo=vite](https://img.shields.io/badge/Vite-6-purple?logo=vite)" alt="Vite">
+&#x20; \<img src="[https://img.shields.io/badge/Status-Deployed-success](https://img.shields.io/badge/Status-Deployed-success)" alt="Status">
+\</p>
 
-```
 ---
 
 ## 🌐 Live Demo
@@ -26,15 +22,20 @@
 - **Frontend:** [ShopEasy Live Website](YOUR_FRONTEND_RENDER_URL)
 - **Backend API:** [ShopEasy Backend](https://ecommerce-backend-rh36.onrender.com)
 
+---
+
 ## 📌 About The Project
 
-ShopEasy is an e-commerce web application developed using React.js. It allows users to browse products, add items to their shopping cart, select delivery options, complete checkout, view their orders and track purchased products.
+ShopEasy is a modern e-commerce web application developed using React.js. It provides users with an online shopping experience where they can browse products, add items to their shopping cart, select delivery options, complete checkout, view their orders and track purchased products.
 
-The application communicates with backend APIs to retrieve product information and manage shopping cart and order operations.
+The frontend communicates with backend REST APIs using Axios to retrieve product information and manage shopping cart and order operations.
+
+---
 
 ## ✨ Features
 
 - 🛍️ Display products with images, prices and ratings.
+- 🔍 Browse and search for products.
 - 🛒 Add products to the shopping cart.
 - ➕ Increase and decrease product quantities.
 - 💰 View shopping cart and payment summary.
@@ -43,15 +44,17 @@ The application communicates with backend APIs to retrieve product information a
 - 📦 View order history.
 - 📍 Track ordered products.
 - 🔄 Fetch and update data using Axios.
-- 📱 Responsive user interface.
 - 🧭 Navigate between pages using React Router.
+- 📱 Responsive user interface.
+
+---
 
 ## 🛠️ Technologies Used
 
 | Technology            | Purpose                       |
 | --------------------- | ----------------------------- |
 | React.js              | Frontend development          |
-| JavaScript            | Application logic             |
+| JavaScript (ES6+)     | Application logic             |
 | HTML5                 | Page structure                |
 | CSS3                  | Styling and responsive design |
 | Vite                  | Development and build tool    |
@@ -60,6 +63,8 @@ The application communicates with backend APIs to retrieve product information a
 | Vitest                | Component testing             |
 | React Testing Library | UI testing                    |
 | Git & GitHub          | Version control               |
+
+---
 
 ## 📂 Project Structure
 
@@ -95,6 +100,8 @@ ShopEasy-Frontend/
 └── README.md
 ```
 
+---
+
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
@@ -115,7 +122,7 @@ cd Ecommerce-project
 npm install
 ```
 
-### 4. Configure environment variables
+### 4. Configure Environment Variables
 
 Create a `.env` file in the root directory.
 
@@ -143,45 +150,88 @@ Open your browser:
 http://localhost:5173
 ```
 
+---
+
 ## 🧪 Run Tests
+
+Run the test suite using:
 
 ```bash
 npm test
 ```
 
+---
+
 ## 🏗️ Build for Production
+
+To create an optimized production build:
 
 ```bash
 npm run build
 ```
 
+The production files will be generated inside the `dist/` directory.
+
+---
+
 ## 🚀 Deployment
 
 The frontend is deployed using **Render Static Sites**.
 
-Production build command:
+**Build command:**
 
 ```bash
 npm install && npm run build
 ```
 
-Publish directory:
+**Publish directory:**
 
 ```text
 dist
 ```
 
+The frontend uses the deployed backend API through the `VITE_API_URL` environment variable.
+
+---
+
 ## 🔗 Backend Integration
 
-The frontend communicates with the ShopEasy backend through REST APIs using Axios.
+ShopEasy communicates with its backend through REST APIs using Axios.
 
-Backend repository: Add your backend GitHub repository URL here.
+Main API operations include:
+
+| API Endpoint            | Method | Purpose                   |
+| ----------------------- | ------ | ------------------------- |
+| `/api/products`         | GET    | Retrieve products         |
+| `/api/cart-items`       | GET    | Retrieve cart items       |
+| `/api/cart-items`       | POST   | Add products to cart      |
+| `/api/delivery-options` | GET    | Retrieve delivery options |
+| `/api/payment-summary`  | GET    | Retrieve payment summary  |
+| `/api/orders`           | GET    | Retrieve customer orders  |
+
+**Backend API:**
+[https://ecommerce-backend-rh36.onrender.com](https://ecommerce-backend-rh36.onrender.com)
+
+---
+
+## 🎯 Future Improvements
+
+- User registration and login.
+- Individual user shopping carts.
+- Admin dashboard for product management.
+- Add, update and delete products.
+- Database integration with Django.
+- Secure payment gateway integration.
+
+---
 
 ## 👨‍💻 Developer
 
 **Akhil Sheelam**
 
 GitHub: [Akhil-Sheelam](https://github.com/Akhil-Sheelam)
+
+Project Repository: [ShopEasy – E-commerce Frontend](https://github.com/Akhil-Sheelam/Ecommerce-project)
 
 ---
 
