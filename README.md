@@ -1,25 +1,27 @@
 # 🛍️ ShopEasy – E-commerce Frontend
 
-\<p align="center">   \<img src="./public/images/logo.png" alt="ShopEasy Logo" width="180"> \</p>
+<p align="center">
+  <img src="./public/images/logo.png" alt="ShopEasy Logo" width="180">
+</p>
 
-\<h3 align="center">A Modern Online Shopping Experience\</h3>
+<h3 align="center">A Modern Online Shopping Experience</h3>
 
-\<p align="center">
-&#x20; A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS.
-\</p>
+<p align="center">
+  A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/React-19-blue?logo=react](https://img.shields.io/badge/React-19-blue?logo=react)" alt="React">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/Vite-6-purple?logo=vite](https://img.shields.io/badge/Vite-6-purple?logo=vite)" alt="Vite">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Deployed-success](https://img.shields.io/badge/Status-Deployed-success)" alt="Status">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-blue?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Vite-6-purple?logo=vite" alt="Vite">
+  <img src="https://img.shields.io/badge/Status-Deployed-success" alt="Status">
+</p>
 
 ---
 
 ## 🌐 Live Demo
 
-- **Frontend:** [ShopEasy Live Website](YOUR_FRONTEND_RENDER_URL)
+- **Frontend:** [ShopEasy Live Website](https://ecommerce-frontend-gkaa.onrender.com/)
 - **Backend API:** [ShopEasy Backend](https://ecommerce-backend-rh36.onrender.com)
 
 ---
@@ -51,18 +53,18 @@ The frontend communicates with backend REST APIs using Axios to retrieve product
 
 ## 🛠️ Technologies Used
 
-| Technology            | Purpose                       |
-| --------------------- | ----------------------------- |
-| React.js              | Frontend development          |
-| JavaScript (ES6+)     | Application logic             |
-| HTML5                 | Page structure                |
-| CSS3                  | Styling and responsive design |
-| Vite                  | Development and build tool    |
-| Axios                 | API communication             |
-| React Router          | Page navigation               |
-| Vitest                | Component testing             |
-| React Testing Library | UI testing                    |
-| Git & GitHub          | Version control               |
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript (ES6+) | Application logic |
+| HTML5 | Page structure |
+| CSS3 | Styling and responsive design |
+| Vite | Development and build tool |
+| Axios | API communication |
+| React Router | Page navigation |
+| Vitest | Component testing |
+| React Testing Library | UI testing |
+| Git & GitHub | Version control |
 
 ---
 
@@ -135,7 +137,7 @@ VITE_API_URL=http://localhost:3000
 For production, configure the following environment variable in Render:
 
 ```env
-VITE_API_URL=(https://ecommerce-frontend-gkaa.onrender.com/checkout)
+VITE_API_URL=https://ecommerce-backend-rh36.onrender.com
 ```
 
 ### 5. Start the development server
@@ -200,17 +202,18 @@ ShopEasy communicates with its backend through REST APIs using Axios.
 
 Main API operations include:
 
-| API Endpoint            | Method | Purpose                   |
-| ----------------------- | ------ | ------------------------- |
-| `/api/products`         | GET    | Retrieve products         |
-| `/api/cart-items`       | GET    | Retrieve cart items       |
-| `/api/cart-items`       | POST   | Add products to cart      |
-| `/api/delivery-options` | GET    | Retrieve delivery options |
-| `/api/payment-summary`  | GET    | Retrieve payment summary  |
-| `/api/orders`           | GET    | Retrieve customer orders  |
+| API Endpoint | Method | Purpose |
+|---|---|---|
+| `/api/products` | GET | Retrieve products |
+| `/api/cart-items` | GET | Retrieve cart items |
+| `/api/cart-items` | POST | Add products to cart |
+| `/api/delivery-options` | GET | Retrieve delivery options |
+| `/api/payment-summary` | GET | Retrieve payment summary |
+| `/api/orders` | GET | Retrieve customer orders |
 
 **Backend API:**
-https://ecommerce-frontend-gkaa.onrender.com
+
+[https://ecommerce-backend-rh36.onrender.com](https://ecommerce-backend-rh36.onrender.com)
 
 ---
 
@@ -235,10 +238,10 @@ Project Repository: [ShopEasy – E-commerce Frontend](https://github.com/Akhil-
 
 ---
 
-\<p align="center">
-&#x20; Made with ❤️ using React.js
-\</p>
+<p align="center">
+  Made with ❤️ using React.js
+</p>
 
-\<p align="center">
-&#x20; \<b>ShopEasy – Making Online Shopping Simple!\</b>
-\</p>
+<p align="center">
+  <b>ShopEasy – Making Online Shopping Simple!</b>
+</p>
