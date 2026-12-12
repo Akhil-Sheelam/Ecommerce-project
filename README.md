@@ -17,6 +17,7 @@
   <img src="https://img.shields.io/badge/Vite-6-purple?logo=vite" alt="Vite">
   <img src="https://img.shields.io/badge/Status-Deployed-success" alt="Status">
 </p>
+
 ```
 ---
 
