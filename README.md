@@ -1,15 +1,23 @@
 # 🛍️ ShopEasy – E-commerce Frontend
 
-\<p align="center">
-&#x20; \<img src="public/images/logo.png" alt="ShopEasy Logo" width="180">
-\</p>
+```html
+<p align="center">
+  <img src="./public/images/logo.png" alt="ShopEasy Logo" width="180">
+</p>
 
-\<h3 align="center">A Modern Online Shopping Experience\</h3>
+<h3 align="center">A Modern Online Shopping Experience</h3>
 
-\<p align="center">   A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS. \</p>
+<p align="center">
+  A responsive e-commerce frontend built using React.js, JavaScript, HTML and CSS.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-blue?logo=react](https://img.shields.io/badge/React-19-blue?logo=react)" alt="React">   \<img src="[https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Vite-6-purple?logo=vite](https://img.shields.io/badge/Vite-6-purple?logo=vite)" alt="Vite">   \<img src="[https://img.shields.io/badge/Status-Deployed-success](https://img.shields.io/badge/Status-Deployed-success)" alt="Status"> \</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-blue?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Vite-6-purple?logo=vite" alt="Vite">
+  <img src="https://img.shields.io/badge/Status-Deployed-success" alt="Status">
+</p>
+```
 ---
 
 ## 🌐 Live Demo
