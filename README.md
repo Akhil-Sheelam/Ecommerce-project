@@ -210,7 +210,7 @@ Main API operations include:
 | `/api/orders`           | GET    | Retrieve customer orders  |
 
 **Backend API:**
-[https://ecommerce-frontend-gkaa.onrender.com/checkout](https://ecommerce-frontend-gkaa.onrender.com/checkout)
+[https://ecommerce-frontend-gkaa.onrender.com]https://ecommerce-frontend-gkaa.onrender.com
 
 ---
 
